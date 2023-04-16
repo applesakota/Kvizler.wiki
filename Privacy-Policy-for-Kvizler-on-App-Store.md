@@ -6,6 +6,6 @@ All other information, including quiz questions, quiz modes, and quiz scores, is
 
 We take reasonable steps to secure the information we collect, including implementing appropriate technical and organizational measures. However, no method of transmission over the internet, or method of electronic storage, is 100% secure. Therefore, we cannot guarantee the absolute security of your information.
 
-If you have any questions or concerns about our privacy policy, please do not hesitate to contact us at [applesakotadev@yahoo.com](mailto:applesakota@gmail.com). We will make every effort to address your concerns.
+If you have any questions or concerns about our privacy policy, please do not hesitate to contact us at [applesakotadev@gmail.com](mailto:applesakota@gmail.com). We will make every effort to address your concerns.
 
 In addition to the information mentioned in our privacy policy, the Kvizler app also uses Internet and Change/Access network state permissions in order to inform the user when they do not have internet capabilities and are unable to refresh data on demand. These permissions are used solely for the purpose of providing the user with a seamless and enjoyable experience within the app. We do not use these permissions for any other purpose or share this information with third parties.
